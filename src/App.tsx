@@ -1,7 +1,7 @@
 import { useDarkMode } from "./hook/useDarkMode";
-import logo from "./assets/images/logo.svg";
-import sun from "./assets/images/icon-sun.svg";
-import moon from "./assets/images/icon-moon.svg";
+import logo from "/assets/images/logo.svg";
+import sun from "/assets/images/icon-sun.svg";
+import moon from "/assets/images/icon-moon.svg";
 import { CardList } from "./components/CardList";
 
 function App() {
